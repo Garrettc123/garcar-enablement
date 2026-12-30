@@ -45,4 +45,4 @@ cd garcar-autonomous-sales && python bootstrap.py
 python -m unittest discover -s tests -v
 ```
 
-All 11 tests pass.
+All 16 tests pass.
